@@ -6,8 +6,7 @@ You may restore from a backup by following this procedure. You will need your ba
 3. If there is already stuff in the `data` folder, make a back up copy of it (just in case).
 4. Replace the entire contents of the `data` folder with the contents of your `homelogger-backup-restore` folder. 
 5. Under the `data/db` folder, rename the `homelogger-backup-xxxxxxxxx.db` file to `homelogger.db`.
-
-You may now start HomeLogger. While starting, make sure to monitor the console output for any errors. 
+6. You may now start HomeLogger. While starting, make sure to monitor the console output for any errors. 
 
 If you run into any issues with this process, please create a new discussion post in the [Get Help](https://github.com/FrancisLaboratories/homelogger/discussions/categories/get-help) section of this repo. 
 
