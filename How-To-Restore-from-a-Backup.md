@@ -1,7 +1,7 @@
 You may restore from a backup by following this procedure. You will need your backup zip file handy.
 
 1. Make sure HomeLogger is not running.
-1. Unzip the contents of your zip file to a folder named `homelogger-backup-restore`
+1. Unzip the contents of your zip file to a new folder (e.g. `homelogger-backup-restore` or something like that)
 2. Find the homelogger `data` folder. If you cloned from GitHub it will be at `server/data`. If you are using Docker, it will be wherever you specified in your `docker-compose.yml` file. You can create it if it doesn't exist
 3. If there is already stuff in the `data` folder, make a back up copy of it (just in case).
 4. Replace the entire contents of the `data` folder with the contents of your `homelogger-backup-restore` folder. 
